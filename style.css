@@ -1,0 +1,8 @@
+@font-face { font-family: Lexend; src: url(lexend.woff2) format('woff2'); font-weight: 300 400; font-display: swap; }
+:root { color-scheme: light dark; --bg: #fafafa; --text: #1c1c1c; --soft: #5c5c5c; --link: #a8492f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161616; --text: #ececec; --soft: #a6a6a6; --link: #f2b8a0; } }
+body { margin: 0 auto; max-width: 36rem; padding: 3rem 1.25rem; background: var(--bg); color: var(--text); font: 300 1rem/1.65 Lexend, system-ui, sans-serif; }
+h1 { font-weight: 400; font-size: 1.6rem; line-height: 1.3; }
+h2 { font-weight: 400; font-size: 1.1rem; margin-top: 2rem; }
+a { color: var(--link); }
+.soft { color: var(--soft); font-size: .9rem; }
